@@ -1,0 +1,6 @@
+<svg width="900" height="160" viewBox="0 0 900 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="160" rx="8" fill="#0d1117" />
+  <rect x="0.5" y="0.5" width="899" height="159" rx="7.5" fill="none" stroke="#30363d" />
+  <text x="450" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="700" fill="#e6edf3" text-anchor="middle">memtune</text>
+  <text x="450" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#8b949e" text-anchor="middle">2x zram (zstd) · earlyoom · sysctl for Arch Linux</text>
+</svg>
